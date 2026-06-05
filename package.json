@@ -1,0 +1,16 @@
+{
+  "name": "capq-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Queue caption jobs in a local JSON store and track their status.",
+  "author": "atevnaibyan",
+  "license": "MIT",
+  "bin": {
+    "capq": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/queue.test.ts"
+  }
+}
